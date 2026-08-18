@@ -78,9 +78,7 @@ endmodule
 ```
 
 # Simulated Output
-
 <img width="850" height="750" alt="image" src="https://github.com/user-attachments/assets/790640c7-5189-448e-92b4-608da9d1c52b" />
-
 
 # Conclusion
 In this experiment, a seven-segment display driver was successfully designed and simulated using Verilog HDL. The simulation results confirmed that the display correctly represented the digits 0 to 9 based on the 4-bit binary input. The testbench effectively verified the functionality of the seven-segment display by applying various input combinations and observing the corresponding segment outputs.
